@@ -26,6 +26,7 @@
         <div class="hero-grid">
           <h1 class="reveal">Building the <em>intelligent</em> systems behind what’s next.</h1>
           <div class="hero-side reveal">
+            <img class="hero-photo" src="assets/profile.jpg" alt="Sayonika Das" />
             <p>I’m Sayonika, a computer scientist who enjoys turning complex systems, data, and ideas into reliable products.</p>
             <a class="button" href="#projects">Explore my work <span>↓</span></a>
           </div>
@@ -33,12 +34,11 @@
         <div class="hero-meta reveal">
           <span>Based in Madison, WI</span><span class="pulse"><i></i> Open to opportunities</span><span>Scroll to explore ↓</span>
         </div>
-        <div class="orb orb-one"></div><div class="orb orb-two"></div>
       </section>
 
       <section class="intro section reveal">
         <p class="eyebrow">01 / About</p>
-        <div><h2>Engineer by craft.<br />Curious by nature.</h2><p class="lead">Currently pursuing an M.S. in Computer Science at the University of Wisconsin–Madison. My work spans high-performance computing, embedded systems, machine learning, and developer tools — from GPU schedulers to wearable AI.</p></div>
+        <div><h2>Engineer by craft.<br />Curious by nature.</h2><p class="lead">I’m an M.S. Computer Science student at UW–Madison who likes building things that are fast, reliable, and a little smarter. I’m curious about how software works under the hood and how AI can make it better — so I spend my time at the intersection of systems and intelligence, turning hard engineering problems into simple, scalable solutions, from GPU schedulers to wearable AI.</p></div>
       </section>
 
       <section id="experience" class="section experience">
@@ -47,7 +47,7 @@
           <article class="job reveal"><div class="job-date">May 2026 — Aug 2026</div><div><p class="job-type">MathWorks · Natick, MA</p><h3>Software Engineer Intern</h3><p>Improved Silent Wrong Answer detection for Embedded Coder with automated localization and targeted search, accelerating investigation <strong>2.5×</strong>. Built a DBSCAN model-similarity framework to group related Simulink defects and focus root-cause analysis.</p><div class="tags"><span>C/C++</span><span>Simulink</span><span>DBSCAN</span></div></div></article>
           <article class="job reveal"><div class="job-date">Jan 2023 — Aug 2025</div><div><p class="job-type">Hewlett Packard Enterprise · Bengaluru, India</p><h3>Software Engineer</h3><p>Built a C++ Core Analysis Engine for 32-socket critical systems, cutting per-event latency by <strong>300 ms</strong>. Shipped LogPilot, an LSTM-powered log analytics platform, along with firmware-level PXE security and a full-stack university relations platform.</p><div class="tags"><span>C++</span><span>React</span><span>Systems</span><span>ML</span></div></div></article>
           <article class="job reveal"><div class="job-date">Jun 2022 — Aug 2022</div><div><p class="job-type">Dell Technologies · Bengaluru, India</p><h3>Cybersecurity Intern</h3><p>Developed Python and ePolicy Orchestrator analytics pipelines for endpoint malware detection, with real-time SPL/Splunk dashboards for network health and detection trends.</p><div class="tags"><span>Python</span><span>Splunk</span><span>Security</span></div></div></article>
-          <article class="job reveal"><div class="job-date">2024 — 2026</div><div><p class="job-type">UW–Madison & HPE</p><h3>Teaching & Technical Training</h3><p>Graduate Teaching Assistant for CS 220: Data Science Programming; previously delivered Generative AI and NLP training through HPE’s Faculty Development Program.</p><div class="tags"><span>Teaching</span><span>Python</span><span>GenAI</span></div></div></article>
+          <article class="job reveal"><div class="job-date">2024 — 2026</div><div><p class="job-type">UW–Madison & HPE</p><h3>Head Teaching Assistant</h3><p>Head Teaching Assistant for CS 220: Data Science Programming — lead the project and autograder development team; deploy and maintain a Dockerized LLM feedback server (Linux, Portainer, MySQL) and the autograder CI/CD pipeline. Previously delivered Generative AI and NLP training through HPE’s Faculty Development Program.</p><div class="tags"><span>Teaching</span><span>Docker</span><span>CI/CD</span><span>MySQL</span></div></div></article>
         </div>
       </section>
 
@@ -55,10 +55,10 @@
         <div class="section-heading reveal"><p class="eyebrow">03 / Selected projects</p><h2>Things I’ve made<br /><em>and investigated.</em></h2></div>
         <div class="project-grid">
           <article class="project project-featured reveal"><p class="project-number">01</p><div class="project-icon">◉</div><h3>NanoMind</h3><p class="project-subtitle">On-device computer vision for assistive wearable AI</p><p>A multi-model edge pipeline combining vision-language retrieval, object detection, and face re-identification on embedded NPU hardware. Created a COCO-2017 evaluation framework and diagnosed a label-mapping regression.</p><div class="tags"><span>Computer Vision</span><span>Edge AI</span><span>C++</span></div></article>
-          <article class="project reveal"><p class="project-number">02</p><h3>Parallel Task Dependency Scheduler</h3><p>Benchmarked C++ DAG scheduling across Kahn’s, OpenMP, and CUDA implementations on 1M+ node graphs. Found topology and synchronization bottlenecks responsible for up to 1,348× regression.</p><div class="tags"><span>CUDA</span><span>OpenMP</span><span>HPC</span></div></article>
-          <article class="project reveal"><p class="project-number">03</p><h3>DayAdapt</h3><p>Weather-aware outfit recommendations using multimodal visual tagging, LLM reasoning, live weather data, and a feedback-driven preference loop.</p><div class="tags"><span>LLMs</span><span>APIs</span><span>Computer Vision</span></div></article>
-          <article class="project reveal"><p class="project-number">04</p><h3>Catalog Indexing Engine</h3><p>Containerized event-streaming and indexing for real-time product queries, with incremental Elasticsearch indexing and LLM-powered unstructured search.</p><div class="tags"><span>Kafka</span><span>Kubernetes</span><span>Elasticsearch</span></div></article>
-          <article class="project reveal"><p class="project-number">05</p><h3>Unix Shell in C</h3><p>A custom Linux shell with process and pipeline management, built-ins, alias-aware validation, and Valgrind-verified leak-free memory management.</p><div class="tags"><span>C</span><span>POSIX</span><span>Linux</span></div></article>
+          <a class="project reveal" href="https://github.com/sayonika02/TaskDependencyScheduler" target="_blank" rel="noopener"><p class="project-number">02</p><h3>Parallel Task Dependency Scheduler <span>↗</span></h3><p>Benchmarked C++ DAG scheduling across Kahn’s, OpenMP, and CUDA implementations on 1M+ node graphs. Found topology and synchronization bottlenecks responsible for up to 1,348× regression.</p><div class="tags"><span>CUDA</span><span>OpenMP</span><span>HPC</span></div></a>
+          <a class="project reveal" href="https://github.com/sayalikulk/sayCheese-repo" target="_blank" rel="noopener"><p class="project-number">03</p><h3>DayAdapt <span>↗</span></h3><p>Weather-aware outfit recommendations using multimodal visual tagging, LLM reasoning, live weather data, and a feedback-driven preference loop.</p><div class="tags"><span>LLMs</span><span>APIs</span><span>Computer Vision</span></div></a>
+          <a class="project reveal" href="https://github.com/BFB-PES" target="_blank" rel="noopener"><p class="project-number">04</p><h3>Catalog Indexing Engine <span>↗</span></h3><p>Containerized event-streaming and indexing for real-time product queries, with incremental Elasticsearch indexing and LLM-powered unstructured search.</p><div class="tags"><span>Kafka</span><span>Kubernetes</span><span>Elasticsearch</span></div></a>
+          <a class="project reveal" href="https://github.com/sayonika02/Custom-Unix-Shell" target="_blank" rel="noopener"><p class="project-number">05</p><h3>Unix Shell in C <span>↗</span></h3><p>A custom Linux shell with process and pipeline management, built-ins, alias-aware validation, and Valgrind-verified leak-free memory management.</p><div class="tags"><span>C</span><span>POSIX</span><span>Linux</span></div></a>
         </div>
       </section>
 
@@ -67,7 +67,12 @@
         <div class="publication-card"><p class="paper-label">IEEE Xplore · ICCIKE 2023</p><h2>Generating 2D Animation<br />for a Short Story</h2><p>Published and presented at the 3rd International Conference on Computational Intelligence and Knowledge Economy, Amity University Dubai.</p><a href="https://doi.org/10.1109/ICCIKE58312.2023.10131811" target="_blank" rel="noopener">Read publication <span>↗</span></a></div>
       </section>
 
-      <section class="skills section reveal"><p class="eyebrow">05 / Toolbox</p><div class="skills-list"><span>Python</span><span>C / C++</span><span>CUDA</span><span>Go</span><span>TypeScript</span><span>React</span><span>PyTorch</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>Kafka</span><span>Linux</span></div></section>
+      <section class="skills section reveal"><p class="eyebrow">05 / Toolbox</p><div class="skill-groups">
+        <div class="skill-group"><h4>Languages</h4><div class="skills-list"><span>C</span><span>C++</span><span>Python</span><span>Java</span><span>Go</span><span>Kotlin</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>Bash / Shell</span><span>MATLAB / Simulink</span></div></div>
+        <div class="skill-group"><h4>Systems & Low-Level</h4><div class="skills-list"><span>Linux Kernel</span><span>POSIX</span><span>Multithreading</span><span>CUDA</span><span>OpenMP</span><span>Socket Programming</span><span>BIOS / UEFI</span><span>GDB</span><span>Valgrind</span><span>perf</span></div></div>
+        <div class="skill-group"><h4>ML & Data</h4><div class="skills-list"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>NLP</span><span>Prompt Engineering</span></div></div>
+        <div class="skill-group"><h4>Cloud & Infra</h4><div class="skills-list"><span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>Apache Kafka</span><span>Apache Spark</span><span>Elasticsearch</span><span>PostgreSQL</span><span>MongoDB</span><span>DynamoDB</span><span>REST APIs</span><span>Git</span></div></div>
+      </div></section>
 
       <section class="contact section reveal"><p class="eyebrow">06 / Contact</p><h2>Let’s build something<br /><em>meaningful.</em></h2><a class="email-link" href="mailto:das76@wisc.edu">das76@wisc.edu <span>↗</span></a><div class="contact-links"><a href="https://www.linkedin.com/in/sayonika-das" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/sayonika02" target="_blank" rel="noopener">GitHub</a><a href="assets/Sayonika_Das_Resume.pdf" target="_blank">Resume</a></div></section>
     </main>
