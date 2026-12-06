@@ -5,7 +5,8 @@
 .social-icons{display:flex;align-items:center;gap:.9rem}
 .social-icons a{display:inline-flex;color:var(--ink)}
 .icon{width:1em;height:1em;fill:currentColor;flex:none}
-.site-header .social-icons .icon{width:16px;height:16px}
+.site-header .social-icons .icon,.contact-links .icon{width:20px;height:20px;max-width:20px;max-height:20px}
+.social-icons a{line-height:0}
 .social-icons a:hover,.header-resume:hover{color:#587500}
 .header-resume span:last-child{color:#6d9414;font-size:1.15em}
 /* Hero availability line */
@@ -21,3 +22,5 @@
 .contact-links{align-items:center}
 .contact-links a{display:inline-flex;align-items:center;gap:.45rem}
 @media(max-width:700px){.header-actions{gap:1rem}.hide-mobile{display:none}}
+/* Caption under hero photo */
+.hero-side .hero-photo-caption{font-size:.8rem;line-height:1.6;margin:-.5rem 0 1.3rem;max-width:280px}
