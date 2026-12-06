@@ -15,16 +15,27 @@
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Home">SD<span>.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publication">Publication</a>
+        <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publication">Research</a>
       </nav>
-      <a class="header-email" href="mailto:das76@wisc.edu">Let's talk <span>↗</span></a>
+      <div class="header-actions">
+        <div class="social-icons">
+          <a href="https://github.com/sayonika02" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+          <!-- TODO: confirm LinkedIn URL (this was already in the repo's Contact section). Paste your profile URL here and in the Contact section below. -->
+          <a href="https://www.linkedin.com/in/sayonika-das" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15zm4.94 12.24V6.17H2.54v7.22h2.4zm-1.2-8.21c.84 0 1.36-.55 1.36-1.28-.02-.75-.52-1.28-1.34-1.28-.82 0-1.36.53-1.36 1.28 0 .73.52 1.28 1.33 1.28h.01zm4.91 8.21V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.28 0-1.85.7-2.17 1.19V6.17h-2.4c.03.68 0 7.22 0 7.22h2.4z"/></svg></a>
+        </div>
+        <a class="header-resume" href="assets/Sayonika_Das_Resume.pdf" download="Sayonika_Das_Resume.pdf"><span class="hide-mobile">Download </span>Resume <span>↓</span></a>
+        <a class="header-email" href="mailto:das76@wisc.edu">Let's talk <span>↗</span></a>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero section">
         <p class="eyebrow reveal">Software Engineer · Systems · Applied AI</p>
         <div class="hero-grid">
-          <h1 class="reveal">Building the <em>intelligent</em> systems behind what’s next.</h1>
+          <div class="reveal">
+            <h1>Building the <em>intelligent</em> systems behind what’s next.</h1>
+            <p class="hero-availability">M.S. CS, UW–Madison · Graduating May 2027 · Open to new-grad SWE / AI / Systems roles</p>
+          </div>
           <div class="hero-side reveal">
             <img class="hero-photo" src="assets/profile.jpg" alt="Sayonika Das" />
             <p>I’m Sayonika, a computer scientist who enjoys turning complex systems, data, and ideas into reliable products.</p>
@@ -47,14 +58,18 @@
           <article class="job reveal"><div class="job-date">May 2026 — Aug 2026</div><div><p class="job-type">MathWorks · Natick, MA</p><h3>Software Engineer Intern</h3><p>Improved Silent Wrong Answer detection for Embedded Coder with automated localization and targeted search, accelerating investigation <strong>2.5×</strong>. Built a DBSCAN model-similarity framework to group related Simulink defects and focus root-cause analysis.</p><div class="tags"><span>C/C++</span><span>Simulink</span><span>DBSCAN</span></div></div></article>
           <article class="job reveal"><div class="job-date">Jan 2023 — Aug 2025</div><div><p class="job-type">Hewlett Packard Enterprise · Bengaluru, India</p><h3>Software Engineer</h3><p>Built a C++ Core Analysis Engine for 32-socket critical systems, cutting per-event latency by <strong>300 ms</strong>. Shipped LogPilot, an LSTM-powered log analytics platform, along with firmware-level PXE security and a full-stack university relations platform.</p><div class="tags"><span>C++</span><span>React</span><span>Systems</span><span>ML</span></div></div></article>
           <article class="job reveal"><div class="job-date">Jun 2022 — Aug 2022</div><div><p class="job-type">Dell Technologies · Bengaluru, India</p><h3>Cybersecurity Intern</h3><p>Developed Python and ePolicy Orchestrator analytics pipelines for endpoint malware detection, with real-time SPL/Splunk dashboards for network health and detection trends.</p><div class="tags"><span>Python</span><span>Splunk</span><span>Security</span></div></div></article>
-          <article class="job reveal"><div class="job-date">2024 — 2026</div><div><p class="job-type">UW–Madison & HPE</p><h3>Head Teaching Assistant</h3><p>Head Teaching Assistant for CS 220: Data Science Programming — lead the project and autograder development team; deploy and maintain a Dockerized LLM feedback server (Linux, Portainer, MySQL) and the autograder CI/CD pipeline. Previously delivered Generative AI and NLP training through HPE’s Faculty Development Program.</p><div class="tags"><span>Teaching</span><span>Docker</span><span>CI/CD</span><span>MySQL</span></div></div></article>
+          <!-- TODO: confirm dates. The original combined entry said "2024 — 2026". The 2025 start is inferred (HPE role ended Aug 2025, so the UW–Madison M.S. began after that). -->
+          <article class="job reveal"><div class="job-date">2025 — 2026</div><div><p class="job-type">UW–Madison · Madison, WI</p><h3>Head Teaching Assistant</h3><p>CS 220: Data Science Programming. Lead the project and autograder development team; deploy and maintain a Dockerized LLM feedback server (Linux, Portainer, MySQL) and the autograder CI/CD pipeline.</p><div class="tags"><span>Teaching</span><span>Docker</span><span>CI/CD</span><span>MySQL</span></div></div></article>
+          <!-- TODO: confirm dates. The 2024 start comes from the original combined entry; the 2025 end is inferred from the HPE role ending Aug 2025. -->
+          <article class="job reveal"><div class="job-date">2024 — 2025</div><div><p class="job-type">Hewlett Packard Enterprise</p><h3>Generative AI & NLP Trainer</h3><p>Delivered Generative AI and NLP training through HPE’s Faculty Development Program.</p><div class="tags"><span>Generative AI</span><span>NLP</span><span>Teaching</span></div></div></article>
         </div>
       </section>
 
       <section id="projects" class="section projects">
         <div class="section-heading reveal"><p class="eyebrow">03 / Selected projects</p><h2>Things I’ve made<br /><em>and investigated.</em></h2></div>
         <div class="project-grid">
-          <article class="project project-featured reveal"><p class="project-number">01</p><div class="project-icon">◉</div><h3>NanoMind</h3><p class="project-subtitle">On-device computer vision for assistive wearable AI</p><p>A multi-model edge pipeline combining vision-language retrieval, object detection, and face re-identification on embedded NPU hardware. Created a COCO-2017 evaluation framework and diagnosed a label-mapping regression.</p><div class="tags"><span>Computer Vision</span><span>Edge AI</span><span>C++</span></div></article>
+          <!-- TODO: replace href="#" below with the FreshLog GitHub repo URL -->
+          <a class="project project-featured reveal" href="#" target="_blank" rel="noopener"><p class="project-number">01</p><div class="project-icon">◉</div><h3>FreshLog <span>↗</span></h3><p class="project-subtitle">A freshness-aware context archive for long-horizon LLM agents</p><p>FreshLog gives LLM agents a memory they can trust. It archives tool observations and context over long tasks, provides agent tools for recall and revalidation, and flags stale observations before an agent acts on them. Evaluated on LOCA-Bench against four baselines, measuring stale-decision rate, task success, and token cost.</p><div class="tags"><span>LLM Agents</span><span>Python</span><span>Memory Systems</span><span>Evaluation</span></div></a>
           <a class="project reveal" href="https://github.com/sayonika02/TaskDependencyScheduler" target="_blank" rel="noopener"><p class="project-number">02</p><h3>Parallel Task Dependency Scheduler <span>↗</span></h3><p>Benchmarked C++ DAG scheduling across Kahn’s, OpenMP, and CUDA implementations on 1M+ node graphs. Found topology and synchronization bottlenecks responsible for up to 1,348× regression.</p><div class="tags"><span>CUDA</span><span>OpenMP</span><span>HPC</span></div></a>
           <a class="project reveal" href="https://github.com/sayalikulk/sayCheese-repo" target="_blank" rel="noopener"><p class="project-number">03</p><h3>DayAdapt <span>↗</span></h3><p>Weather-aware outfit recommendations using multimodal visual tagging, LLM reasoning, live weather data, and a feedback-driven preference loop.</p><div class="tags"><span>LLMs</span><span>APIs</span><span>Computer Vision</span></div></a>
           <a class="project reveal" href="https://github.com/BFB-PES" target="_blank" rel="noopener"><p class="project-number">04</p><h3>Catalog Indexing Engine <span>↗</span></h3><p>Containerized event-streaming and indexing for real-time product queries, with incremental Elasticsearch indexing and LLM-powered unstructured search.</p><div class="tags"><span>Kafka</span><span>Kubernetes</span><span>Elasticsearch</span></div></a>
@@ -65,16 +80,30 @@
       <section id="publication" class="section publication reveal">
         <p class="eyebrow">04 / Research</p>
         <div class="publication-card"><p class="paper-label">IEEE Xplore · ICCIKE 2023</p><h2>Generating 2D Animation<br />for a Short Story</h2><p>Published and presented at the 3rd International Conference on Computational Intelligence and Knowledge Economy, Amity University Dubai.</p><a href="https://doi.org/10.1109/ICCIKE58312.2023.10131811" target="_blank" rel="noopener">Read publication <span>↗</span></a></div>
+        <div class="publication-card"><p class="paper-label">Research project · Edge AI</p><h2>NanoMind — On-device computer vision<br />for assistive wearable AI</h2><p>A multi-model edge pipeline combining vision-language retrieval, object detection, and face re-identification on embedded NPU hardware. Created a COCO-2017 evaluation framework and diagnosed a label-mapping regression.</p></div>
       </section>
 
       <section class="skills section reveal"><p class="eyebrow">05 / Toolbox</p><div class="skill-groups">
+        <div class="skill-core">
+          <div class="skill-group"><h4>Core · Systems</h4><div class="skills-list core"><span>C</span><span>C++</span><span>CUDA</span><span>OpenMP</span><span>Linux</span><span>BIOS / UEFI</span></div></div>
+          <div class="skill-group"><h4>Core · AI</h4><div class="skills-list core"><span>Python</span><span>PyTorch</span><span>LLM Agents</span><span>Prompt Engineering</span><span>NLP</span></div></div>
+          <div class="skill-group"><h4>Core · Backend / Infra</h4><div class="skills-list core"><span>Go</span><span>Kafka</span><span>Kubernetes</span><span>Elasticsearch</span><span>PostgreSQL</span></div></div>
+        </div>
         <div class="skill-group"><h4>Languages</h4><div class="skills-list"><span>C</span><span>C++</span><span>Python</span><span>Java</span><span>Go</span><span>Kotlin</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>Bash / Shell</span><span>MATLAB / Simulink</span></div></div>
         <div class="skill-group"><h4>Systems & Low-Level</h4><div class="skills-list"><span>Linux Kernel</span><span>POSIX</span><span>Multithreading</span><span>CUDA</span><span>OpenMP</span><span>Socket Programming</span><span>BIOS / UEFI</span><span>GDB</span><span>Valgrind</span><span>perf</span></div></div>
-        <div class="skill-group"><h4>ML & Data</h4><div class="skills-list"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>NLP</span><span>Prompt Engineering</span></div></div>
+        <div class="skill-group"><h4>ML & Data</h4><div class="skills-list"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>NLP</span><span>Prompt Engineering</span><span>LLM Agents</span></div></div>
         <div class="skill-group"><h4>Cloud & Infra</h4><div class="skills-list"><span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>Apache Kafka</span><span>Apache Spark</span><span>Elasticsearch</span><span>PostgreSQL</span><span>MongoDB</span><span>DynamoDB</span><span>REST APIs</span><span>Git</span></div></div>
       </div></section>
 
-      <section class="contact section reveal"><p class="eyebrow">06 / Contact</p><h2>Let’s build something<br /><em>meaningful.</em></h2><a class="email-link" href="mailto:das76@wisc.edu">das76@wisc.edu <span>↗</span></a><div class="contact-links"><a href="https://www.linkedin.com/in/sayonika-das" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/sayonika02" target="_blank" rel="noopener">GitHub</a><a href="assets/Sayonika_Das_Resume.pdf" target="_blank">Resume</a></div></section>
+      <section class="contact section reveal"><p class="eyebrow">06 / Contact</p><h2>Let’s build something<br /><em>meaningful.</em></h2><a class="email-link" href="mailto:das76@wisc.edu">das76@wisc.edu <span>↗</span></a>
+        <p class="contact-note">I'm looking for new-grad / entry-level Software Engineer, AI Engineer, and Systems/Embedded roles starting May–June 2027 — based in Madison, WI, open to relocation and remote.</p>
+        <a class="button" href="assets/Sayonika_Das_Resume.pdf" download="Sayonika_Das_Resume.pdf">Download Resume <span>↓</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/sayonika02" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          <!-- TODO: confirm LinkedIn URL (same as in the header) -->
+          <a href="https://www.linkedin.com/in/sayonika-das" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15zm4.94 12.24V6.17H2.54v7.22h2.4zm-1.2-8.21c.84 0 1.36-.55 1.36-1.28-.02-.75-.52-1.28-1.34-1.28-.82 0-1.36.53-1.36 1.28 0 .73.52 1.28 1.33 1.28h.01zm4.91 8.21V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.28 0-1.85.7-2.17 1.19V6.17h-2.4c.03.68 0 7.22 0 7.22h2.4z"/></svg>LinkedIn</a>
+        </div>
+      </section>
     </main>
     <footer><span>© <span id="year"></span> Sayonika Das</span><span>Designed with intention</span></footer>
     <script src="script.js"></script>
